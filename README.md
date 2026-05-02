@@ -1,20 +1,27 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Rasoi Assistant 🥘
 
-# Run and deploy your AI Studio app
+Smart cooking suggestions from your kitchen ingredients. First 3 free! 🥘✨
 
-This contains everything you need to run your app locally.
+## Features
+- AI-powered dish suggestions based on your ingredients.
+- Photo upload support for identifying items in your fridge.
+- Step-by-step recipes in Hinglish (Hindi + English).
+- YouTube integration for video help.
+- Ethical micro-payment model (₹1) or social sharing loop.
 
-View your app in AI Studio: https://ai.studio/apps/a5836497-1304-4092-9d5d-a36a0892161f
+## Deployment on Vercel
+This project is configured for one-click deployment on Vercel.
 
-## Run Locally
+### Environment Variables
+- `GEMINI_API_KEY`: Your Google Gemini API Key.
 
-**Prerequisites:**  Node.js
+### Development
+```bash
+npm install
+npm run dev
+```
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Build
+```bash
+npm run build
+```
