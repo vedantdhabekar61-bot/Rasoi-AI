@@ -1,0 +1,8 @@
+{
+  "name": "Rasoi Assistant",
+  "description": "Smart cooking suggestions from your kitchen ingredients. First 3 free! 🥘✨",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
